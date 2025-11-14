@@ -62,4 +62,4 @@
 
 DariaLokt (dlok)
 
-Фримерман Надежда Сергеевна
+Nadezhda-Frimerman
