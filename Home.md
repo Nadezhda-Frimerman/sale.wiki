@@ -6,44 +6,58 @@
 
 # Стек технологий
 
-🏗 Backend Framework:
-  ├── Spring Boot 2.7
-  ├── Java 11
-  └── Maven
+### 🏗 Backend Framework:
 
-🗄 Database:
-  ├── PostgreSQL (production)
-  ├── H2 Database (testing)
-  ├── Spring Data JPA + Hibernate ORM
-  ├── Spring Transaction Management (@Transactional)
-  └── Liquibase (migrations)
+* Spring Boot 2.7
+* Java 11
+* Maven
 
-🔐 Security:
-  ├── Spring Security
-  └── BCryptPasswordEncoder
-Spring Security
-HTTP Basic Authentication
-BCrypt password encoding
-Method-level Security (@PreAuthorize)
-CORS Configuration
-Session Management
+### 🗄 Database:
 
-🌐 Web Layer:
-  ├── Spring MVC (REST)
-  ├── OpenAPI 3 + Swagger UI
-  └── Bean Validation
+* PostgreSQL (production)
+* H2 Database (testing)
+* Spring Data JPA + Hibernate ORM
+* Spring Transaction Management (@Transactional)
+* Liquibase (migrations)
 
-📝 Logging:
-  ├── SLF4J (API)
-  └── Logback (implementation)
+### 🔐 Security:
 
-🛠 Development Tools:
-  ├── MapStruct (mapping)
-  ├── Lombok (code generation)
-  └── Commons IO (file utils)
+* Spring Security
+* HTTP Basic Authentication
+* BCrypt password encoding
+* Method-level Security (@PreAuthorize)
+* CORS Configuration
+* Session Management
 
-✅ Testing:
-  ├── Spring Boot Test
-  └── Spring Security Test
+### 🌐 Web Layer:
+
+* Spring MVC REST Controllers
+* SpringDoc OpenAPI 3 + Swagger UI
+* Spring Multipart File Upload
+* Bean Validation
+
+### 📝 Logging:
+
+* SLF4J + Logback
+
+### 🛠 Development Tools:
+
+* MapStruct (object mapping)
+* Lombok (code generation)
+* Apache Commons IO (file utilities)
+
+### ⚙️ Configuration
+
+* Spring Configuration Properties
+* Spring Profiles
+
+### 🧪 Testing
+
+* JUnit 5 + Spring Boot Test
+* Spring Security Test
+* H2 In-Memory Database
+* MockMvc (web testing)
+
 # Исполнители
 DariaLokt (dlok)
+Фримерман Надежда Сергеевна
